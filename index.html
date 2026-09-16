@@ -54,8 +54,8 @@
 
       <p class="hero-desc">
         I turn messy, high-stakes backend problems into systems that just work &mdash; and keep working
-        after I've moved on. Over 8 years I've taken a real-estate platform from 5 U.S. states to 10,
-        led a 12-engineer team through biweekly releases, and now own data pipelines for Reuters'
+        after I've moved on. Over 8 years I've taken a real-estate platform from 5 U.S. states to 12,
+        led a 4-person engineering team through biweekly releases, and now own data pipelines for Reuters'
         global content platform. Django and DRF are my home base; AWS, Celery and Go are what I reach
         for when Django alone isn't enough.
       </p>
@@ -72,11 +72,11 @@
           <span class="metric-label">in production systems</span>
         </div>
         <div class="metric">
-          <span class="metric-num">12</span>
+          <span class="metric-num">4</span>
           <span class="metric-label">engineers led at Kellton</span>
         </div>
         <div class="metric">
-          <span class="metric-num">100<span class="unit">%</span></span>
+          <span class="metric-num">140<span class="unit">%</span></span>
           <span class="metric-label">market coverage growth @ Scop</span>
         </div>
       </div>
@@ -92,15 +92,15 @@
 
       <div class="impact-grid">
         <div class="impact-card">
-          <span class="impact-metric">5 &rarr; 10</span>
-          <p class="impact-desc">U.S. states covered by Scop's real-estate platform under my ownership &mdash; a 100% jump in market reach and revenue.</p>
+          <span class="impact-metric">5 &rarr; 12</span>
+          <p class="impact-desc">U.S. states covered by Scop's real-estate platform under my ownership &mdash; a 140% jump in market reach and revenue.</p>
         </div>
         <div class="impact-card">
-          <span class="impact-metric">12 Engineers</span>
-          <p class="impact-desc">Led and mentored a team of 12 at Kellton as Scrum Master, owning biweekly releases, PR review, and technical direction.</p>
+          <span class="impact-metric">4-Person Team</span>
+          <p class="impact-desc">Led a 4-person engineering team at Kellton (2 backend, 1 UX designer, 1 frontend) as de facto technical lead, owning biweekly releases, PR review, and technical direction.</p>
         </div>
         <div class="impact-card">
-          <span class="impact-metric">350+ Machines</span>
+          <span class="impact-metric">200+ Machines</span>
           <p class="impact-desc">IoT vending fleet at Grubox run on a Django backend I built, plus a real-time offers engine that lifted sales on weak SKUs.</p>
         </div>
         <div class="impact-card">
@@ -128,10 +128,10 @@
           I design and ship RESTful APIs, background-processing pipelines, and cloud-native services
           in Python &mdash; primarily Django and Django REST Framework, with FastAPI and Flask where
           they fit better. I've taken products from early-startup scrappiness (Grubox, Teamwave) through
-          enterprise scale (Reuters Connect, JLL's Prism), and led a team of five through client delivery
-          and biweekly releases at Scop. Comfortable owning a service end-to-end: schema design,
-          async task orchestration with Celery/Redis, deployment on AWS, and the on-call debugging
-          that comes after.
+          enterprise scale (Reuters Connect, JLL's Prism), and led a 4-person team through client delivery
+          and biweekly releases at Scop. Comfortable owning a service end-to-end: schema design, query
+          optimization (catching N+1 problems in review before they reach production), async task
+          orchestration with Celery/Redis, deployment on AWS, and the on-call debugging that comes after.
         </p>
         <div class="about-facts">
           <div class="fact"><span class="fact-k">Based in</span><span class="fact-v">India (remote-ready)</span></div>
@@ -162,10 +162,12 @@
           <ul class="entry-points">
             <li>Led backend development for a platform letting media orgs buy, sell and distribute news across video, photo, text and audio.</li>
             <li>Built serverless data-migration and backfill pipelines on AWS Lambda, S3, DynamoDB and SWF for partner onboarding and metadata sync.</li>
+            <li>Migrated the video partner feed pipeline to a new Feed Crawler microservice that parses XML partner feeds; onboarded 20+ new partners via a custom generic-feed provider built on top of it.</li>
+            <li>Built GenAI-powered workflows with LiteLLM and the Claude API to automate content classification and metadata enrichment, cutting manual engineering effort across the team.</li>
             <li>Used CloudWatch for monitoring/incident response, and Jenkins for CI/CD across environments.</li>
           </ul>
           <div class="tags">
-            <span class="tag">Django</span><span class="tag">DRF</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SWF</span><span class="tag">CloudWatch</span><span class="tag">Jenkins</span>
+            <span class="tag">Django</span><span class="tag">DRF</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SWF</span><span class="tag">CloudWatch</span><span class="tag">Jenkins</span><span class="tag">LiteLLM</span><span class="tag">Claude API</span>
           </div>
         </article>
 
@@ -193,9 +195,9 @@
           <h3 class="entry-role">Senior Software Engineer <span class="entry-co">@ Kellton</span></h3>
           <p class="entry-sub">Scop (real-estate) &amp; Prism (JLL property management)</p>
           <ul class="entry-points">
-            <li>Grew a real-estate buying platform from 5 to 10 active U.S. states &mdash; a 100% jump in coverage and revenue.</li>
+            <li>Grew a real-estate buying platform from 5 to 12 active U.S. states &mdash; a 140% jump in coverage and revenue.</li>
             <li>Built a Go-based microservice for MLS data retrieval, integrated via daily Celery-scheduled jobs into the Django monolith.</li>
-            <li>Managed and mentored a team of 12 as Scrum Master; owned biweekly releases, PR review, and technical decisions.</li>
+            <li>Led a 4-person team (2 backend engineers, 1 UX designer, 1 frontend engineer) as de facto technical lead; owned biweekly releases, PR review, and technical decisions.</li>
             <li>On Prism (JLL): built async task processing with Celery/Redis for work orders, inspections and maintenance scheduling; handled production support with Sentry &amp; Datadog.</li>
           </ul>
           <div class="tags">
@@ -227,7 +229,7 @@
           <h3 class="entry-role">Full Stack Developer <span class="entry-co">@ Grubox</span></h3>
           <p class="entry-sub">IoT-based vending machine network, NCR region</p>
           <ul class="entry-points">
-            <li>Built the Django/DRF backend powering the mobile ordering app for 350+ vending machines.</li>
+            <li>Built the Django/DRF backend powering the mobile ordering app for 200+ vending machines.</li>
             <li>Shipped a real-time offers &amp; discount engine that lifted daily sales on low-performing SKUs.</li>
           </ul>
           <div class="tags">
@@ -287,10 +289,11 @@
             <li>Design data-ingestion pipelines and microservices supporting partner onboarding, provider integrations, metadata processing and reliable content delivery.</li>
             <li>Build Python migration/backfill services for legacy and live datasets, handling bulk processing while preserving data accuracy and consistency.</li>
             <li>Architect serverless workflows on Lambda, S3, DynamoDB and AWS SWF to automate onboarding, logo management and metadata sync across distributed systems.</li>
-            <li>Automate previously manual operations &mdash; partner logo updates, metadata corrections, bulk updates &mdash; cutting manual effort and turnaround time.</li>
+            <li>Migrated the video partner feed pipeline to a new Feed Crawler microservice &mdash; a Python service parsing XML partner feeds &mdash; and onboarded 20+ new partners via a custom generic-feed provider built on top of it.</li>
+            <li>Built GenAI-powered workflows using LiteLLM, the Claude API and GitHub Copilot to automate content classification and metadata enrichment, reducing manual engineering effort across the team.</li>
             <li>Use CloudWatch for monitoring/incident investigation and Jenkins for CI/CD; apply prompt engineering to streamline content-ops workflows.</li>
           </ul>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SWF</span><span class="tag">Jenkins</span></div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SWF</span><span class="tag">Jenkins</span><span class="tag">LiteLLM</span><span class="tag">Claude API</span></div>
         </article>
 
         <article class="project-card project-card-wide">
@@ -300,11 +303,11 @@
           </div>
           <p class="project-core"><span class="core-label">core:</span> Django/DRF &middot; Celery &middot; PostgreSQL &middot; Go (data service)</p>
           <ul class="project-points">
-            <li>Owned backend development for a real-estate buying platform, growing live coverage from 5 to 10 eastern U.S. states &mdash; a 100% increase in market reach and revenue.</li>
+            <li>Owned backend development for a real-estate buying platform, growing live coverage from 5 to 12 eastern U.S. states &mdash; a 140% increase in market reach and revenue.</li>
             <li>Designed a microservices architecture with a Go service for high-throughput MLS data retrieval, integrated into the Django monolith via daily Celery-scheduled jobs.</li>
             <li>Built ingestion pipelines normalizing raw listing data (Zillow, Realtor, Rent) into a relational schema, exposed through DRF APIs.</li>
             <li>Implemented core business logic for yield and maintenance-cost calculations used by the market team to judge property profitability.</li>
-            <li>Managed and mentored a team of 12 engineers as Scrum Master; owned biweekly release cycles, PR review and technical decision-making.</li>
+            <li>Led a 4-person team (2 backend engineers, 1 UX designer, 1 frontend engineer) as de facto technical lead; owned biweekly release cycles, PR review and technical decision-making.</li>
             <li>Worked directly with clients to gather requirements and translate them into technical scope, keeping delivery predictable as the team grew.</li>
           </ul>
           <div class="tags"><span class="tag">Django</span><span class="tag">DRF</span><span class="tag">Celery</span><span class="tag">PostgreSQL</span><span class="tag">Go (integration)</span></div>
@@ -363,7 +366,7 @@
           </div>
           <p class="project-core"><span class="core-label">core:</span> Django/DRF &middot; AngularJS &middot; Redis</p>
           <ul class="project-points">
-            <li>Built the backend powering Grubox's mobile ordering app for a 350+ machine IoT vending fleet.</li>
+            <li>Built the backend powering Grubox's mobile ordering app for a 200+ machine IoT vending fleet.</li>
             <li>Built the staff dashboard frontend in AngularJS for bulk order placement and inventory monitoring.</li>
             <li>Shipped internal dashboards and features that improved day-to-day operations for the internal team.</li>
             <li>Designed a real-time offers-and-discount engine that validated conditions dynamically and lifted sales on underperforming products.</li>
@@ -447,11 +450,11 @@
         </div>
         <div class="skill-group">
           <div class="skill-group-head"><h4 class="mono">AI &amp; LLM Integration</h4><span class="prof-bar" title="Proficiency"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
-          <div class="tags"><span class="tag">Prompt Engineering</span><span class="tag">Anthropic Claude API</span><span class="tag">LLM-Powered Automation</span><span class="tag">AI-Assisted Workflows</span><span class="tag">AI-Powered Web Crawling</span></div>
+          <div class="tags"><span class="tag">Prompt Engineering</span><span class="tag">Anthropic Claude API</span><span class="tag">LiteLLM</span><span class="tag">LLM-Powered Automation</span><span class="tag">AI-Assisted Workflows</span><span class="tag">AI-Powered Web Crawling</span></div>
         </div>
         <div class="skill-group">
           <div class="skill-group-head"><h4 class="mono">Practices</h4><span class="prof-bar" title="Proficiency"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
-          <div class="tags"><span class="tag">RBAC / Auth</span><span class="tag">TDD</span><span class="tag">Microservices</span><span class="tag">Scrum Master</span><span class="tag">Agile/Scrum</span><span class="tag">Prompt Engineering</span><span class="tag">LLM Integrations</span></div>
+          <div class="tags"><span class="tag">RBAC / Auth</span><span class="tag">TDD</span><span class="tag">Microservices</span><span class="tag">Technical Leadership</span><span class="tag">Agile/Scrum</span><span class="tag">Prompt Engineering</span><span class="tag">LLM Integrations</span></div>
         </div>
       </div>
     </div>

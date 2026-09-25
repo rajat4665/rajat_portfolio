@@ -104,8 +104,12 @@
           <p class="impact-desc">IoT vending fleet at Grubox run on a Django backend I built, plus a real-time offers engine that lifted sales on weak SKUs.</p>
         </div>
         <div class="impact-card">
-          <span class="impact-metric">manual &rarr; automated</span>
-          <p class="impact-desc">Replaced manual partner onboarding, logo updates and metadata fixes at Reuters Connect with serverless AWS pipelines.</p>
+          <span class="impact-metric">8s &rarr; 0.5s</span>
+          <p class="impact-desc">Cut internal dashboard load time 16x at Reuters Connect by shipping self-service config editing with pagination and lazy loading &mdash; freeing engineers from routine config requests.</p>
+        </div>
+        <div class="impact-card">
+          <span class="impact-metric">178 Partners</span>
+          <p class="impact-desc">Built the generic feed-provider framework powering Reuters Connect's partner onboarding, cutting per-partner setup from 10 days to 3.</p>
         </div>
         <div class="impact-card">
           <span class="impact-metric">Celery + Redis</span>
@@ -134,7 +138,7 @@
           orchestration with Celery/Redis, deployment on AWS, and the on-call debugging that comes after.
         </p>
         <div class="about-facts">
-          <div class="fact"><span class="fact-k">Based in</span><span class="fact-v">India (remote-ready)</span></div>
+          <div class="fact"><span class="fact-k">Based in</span><span class="fact-v">India &mdash; open to relocate: Hyderabad, Bangalore, NCR</span></div>
           <div class="fact"><span class="fact-k">Focus</span><span class="fact-v">Django / DRF / AWS / Microservices</span></div>
           <div class="fact"><span class="fact-k">Currently</span><span class="fact-v">SII Group India &mdash; Reuters Connect</span></div>
           <div class="fact"><span class="fact-k">Education</span><span class="fact-v">B.Tech ECE, GNDU Amritsar</span></div>
@@ -158,17 +162,35 @@
             <span class="mono ts">2025-08 &rarr; present</span>
           </div>
           <h3 class="entry-role">Senior Software Engineer <span class="entry-co">@ SII Group India</span></h3>
-          <p class="entry-sub">Reuters Connect &mdash; global content distribution platform</p>
+          <p class="entry-sub">Reuters Connect &mdash; global content distribution platform, 178 content partners</p>
           <ul class="entry-points">
-            <li>Led backend development for a platform letting media orgs buy, sell and distribute news across video, photo, text and audio.</li>
-            <li>Built serverless data-migration and backfill pipelines on AWS Lambda, S3, DynamoDB and SWF for partner onboarding and metadata sync.</li>
-            <li>Engineered event-driven microservices using DynamoDB Streams as event sources triggering Lambda functions, with SWF fanout workflows orchestrating downstream distributed services; debugged event-ordering issues, retry failures and SWF activity timeouts in production.</li>
-            <li>Migrated the video partner feed pipeline to a new Feed Crawler microservice that parses XML partner feeds; onboarded 20+ new partners via a custom generic-feed provider built on top of it.</li>
-            <li>Built GenAI-powered workflows with LiteLLM and the Claude API to automate content classification and metadata enrichment, cutting manual engineering effort across the team.</li>
-            <li>Used CloudWatch for monitoring/incident response, and Jenkins for CI/CD across environments.</li>
+            <li>Own backend services for Reuters Connect, where media organisations buy, sell and distribute news across video, photo, text and audio, serving 178 content partners.</li>
+            <li>Engineered an event-driven pipeline (DynamoDB Streams &rarr; Lambda &rarr; SWF fan-out workflows) processing 30,000&ndash;50,000 feed ingestions per day across all content providers; owned production debugging of event-ordering, retry and activity-timeout failures across distributed services.</li>
+            <li>Designed and built a generic feed-provider framework in the Feed Crawler service, onboarding 20+ partners through standardized feed formats and cutting per-partner onboarding from 10 days to 3.</li>
+            <li>Led migration of the video partner feed pipeline from a legacy ingestion service to a new Python microservice that parses XML partner feeds, making feed processing 70% faster.</li>
+            <li>Built Python services for data migration, backfill and bulk processing of 3 million+ legacy and live records, with CloudWatch monitoring and Jenkins-driven CI/CD.</li>
+            <li>Proposed and delivered self-service configuration editing in the internal team dashboard, letting product managers make config changes without engineering involvement; cut dashboard page load time from ~8 seconds to 0.5 seconds with pagination and lazy loading.</li>
+            <li>Built GenAI workflows with LiteLLM and the Claude API to automate content classification and metadata enrichment, reducing manual engineering effort on these tasks by 50%.</li>
           </ul>
           <div class="tags">
             <span class="tag">Django</span><span class="tag">DRF</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SWF</span><span class="tag">CloudWatch</span><span class="tag">Jenkins</span><span class="tag">LiteLLM</span><span class="tag">Claude API</span>
+          </div>
+        </article>
+
+        <article class="entry" data-status="done">
+          <div class="entry-meta">
+            <span class="pill pill-done">COMPLETED</span>
+            <span class="mono ts">2025-02 &rarr; 2025-08</span>
+          </div>
+          <h3 class="entry-role">Technical Lead <span class="entry-co">@ VR TechSoft</span></h3>
+          <p class="entry-sub">Early-stage software services startup &mdash; client delivery &amp; Halliburton DFS project</p>
+          <ul class="entry-points">
+            <li>Led the engineering team, owning technical decisions and client delivery; mentored junior engineers and conducted their performance reviews.</li>
+            <li>Owned system design for client projects &mdash; HLD/LLD &mdash; guiding the team from design through implementation.</li>
+            <li>Built smart alarms and oil-production monitoring for Halliburton's DFS project as a Python microservice integrated with Java services and a multi-schema PostgreSQL database; scheduled jobs check well temperature and other operating metrics and alert operators to abnormal readings.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">System Design</span><span class="tag">Technical Leadership</span>
           </div>
         </article>
 
@@ -286,14 +308,13 @@
           </div>
           <p class="project-core"><span class="core-label">core:</span> AWS Lambda &middot; DynamoDB &middot; S3 &middot; SWF &middot; Django/DRF</p>
           <ul class="project-points">
-            <li>Own backend development for a global content-distribution platform where media organizations buy, sell and distribute news across video, photo, text and audio formats.</li>
-            <li>Design data-ingestion pipelines and microservices supporting partner onboarding, provider integrations, metadata processing and reliable content delivery.</li>
-            <li>Build Python migration/backfill services for legacy and live datasets, handling bulk processing while preserving data accuracy and consistency.</li>
-            <li>Architect serverless workflows on Lambda, S3, DynamoDB and AWS SWF to automate onboarding, logo management and metadata sync across distributed systems.</li>
-            <li>Engineered event-driven microservices using DynamoDB Streams as event sources triggering Lambda functions, with SWF fanout workflows orchestrating downstream distributed services; debugged event-ordering issues, retry failures and SWF activity timeouts in production.</li>
-            <li>Migrated the video partner feed pipeline to a new Feed Crawler microservice &mdash; a Python service parsing XML partner feeds &mdash; and onboarded 20+ new partners via a custom generic-feed provider built on top of it.</li>
-            <li>Built GenAI-powered workflows using LiteLLM, the Claude API and GitHub Copilot to automate content classification and metadata enrichment, reducing manual engineering effort across the team.</li>
-            <li>Use CloudWatch for monitoring/incident investigation and Jenkins for CI/CD; apply prompt engineering to streamline content-ops workflows.</li>
+            <li>Own backend services for a global content-distribution platform where media organizations buy, sell and distribute news across video, photo, text and audio formats, serving 178 content partners.</li>
+            <li>Engineered an event-driven pipeline (DynamoDB Streams &rarr; Lambda &rarr; SWF fan-out workflows) processing 30,000&ndash;50,000 feed ingestions per day across all content providers; owned production debugging of event-ordering, retry and activity-timeout failures across distributed services.</li>
+            <li>Designed and built a generic feed-provider framework in the Feed Crawler service, onboarding 20+ partners through standardized feed formats and cutting per-partner onboarding from 10 days to 3.</li>
+            <li>Led migration of the video partner feed pipeline from a legacy ingestion service to a new Python microservice parsing XML partner feeds, making feed processing 70% faster.</li>
+            <li>Built Python migration, backfill and bulk-processing services for 3 million+ legacy and live records, with CloudWatch monitoring and Jenkins-driven CI/CD.</li>
+            <li>Proposed and delivered self-service configuration editing in the internal team dashboard, letting product managers make config changes without engineering involvement; cut dashboard page load time from ~8 seconds to 0.5 seconds with pagination and lazy loading.</li>
+            <li>Built GenAI-powered workflows using LiteLLM, the Claude API and GitHub Copilot to automate content classification and metadata enrichment, reducing manual engineering effort on these tasks by 50%.</li>
           </ul>
           <div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">SWF</span><span class="tag">Jenkins</span><span class="tag">LiteLLM</span><span class="tag">Claude API</span></div>
         </article>
@@ -344,6 +365,21 @@
             <li>Used CloudFormation to onboard new projects onto the platform without manual environment setup.</li>
           </ul>
           <div class="tags"><span class="tag">Lambda</span><span class="tag">Step Functions</span><span class="tag">CloudFormation</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Halliburton DFS</h3>
+            <span class="mono project-tag">oil &amp; gas monitoring &middot; Feb 2025 &ndash; Aug 2025</span>
+          </div>
+          <p class="project-core"><span class="core-label">core:</span> Python &middot; Java services &middot; multi-schema PostgreSQL</p>
+          <ul class="project-points">
+            <li>As Technical Lead at VR TechSoft, owned system design (HLD/LLD) and delivery for Halliburton's DFS oil-production monitoring project.</li>
+            <li>Built smart alarms and production monitoring as a Python microservice integrated with existing Java services and a multi-schema PostgreSQL database.</li>
+            <li>Scheduled jobs check well temperature and other operating metrics, alerting operators to abnormal readings.</li>
+            <li>Mentored junior engineers and conducted performance reviews while guiding the team from design through implementation.</li>
+          </ul>
+          <div class="tags"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">System Design</span></div>
         </article>
 
         <article class="project-card">
@@ -490,7 +526,7 @@
     <div class="section-inner">
       <p class="eyebrow">// get in touch</p>
       <h2 class="section-title">Let's build something reliable.</h2>
-      <p class="section-sub">Open to Lead / Senior Software Engineer roles. Based in India, comfortable working across US/EU hours.</p>
+      <p class="section-sub">Open to Lead / Senior Software Engineer roles. Based in India, open to relocate to Hyderabad, Bangalore or NCR.</p>
 
       <div class="contact-grid">
         <a href="mailto:rajat4665@gmail.com" class="contact-card">
